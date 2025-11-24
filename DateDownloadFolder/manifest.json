@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "日期下载文件夹",
+  "description": "自动将下载文件保存到以当前日期命名的文件夹中",
+  "version": "1.0",
+  "permissions": [
+    "downloads",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "images/icon16.svg",
+      "48": "images/icon48.svg",
+      "128": "images/icon128.svg"
+    },
+    "default_title": "日期下载文件夹"
+  },
+  "icons": {
+    "16": "images/icon16.svg",
+    "48": "images/icon48.svg",
+    "128": "images/icon128.svg"
+  }
+}

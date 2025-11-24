@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <rect width="48" height="48" fill="#4285F4" rx="9"/>
+  <path d="M9 12v30h30V21H27V12H9z" fill="white"/>
+  <text x="15" y="19.5" font-size="6" fill="#4285F4">日期</text>
+</svg>
